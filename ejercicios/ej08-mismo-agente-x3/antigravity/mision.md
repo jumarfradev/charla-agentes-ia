@@ -1,6 +1,6 @@
 # Misión para el Agent Manager de Antigravity
 
-Pega este texto como tarea en el Agent Manager (modo recomendado: agent-assisted),
+Pega este texto como tarea en el Agent Manager (modo recomendado: Review-driven; Review Policy en "Request Review"),
 con un proyecto creado sobre cualquier carpeta:
 
 ---

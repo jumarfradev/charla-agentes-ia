@@ -9,5 +9,4 @@ def formatear_tarea(tarea: dict) -> str:
 
 def contar_pendientes(tareas: list[dict]) -> int:
     """Cuenta cuántas tareas quedan pendientes (no hechas)."""
-    # NOTA: esta función tiene un bug plantado a propósito (ver ISSUES.md, issue #2).
     return sum(1 for t in tareas if t["hecha"])
