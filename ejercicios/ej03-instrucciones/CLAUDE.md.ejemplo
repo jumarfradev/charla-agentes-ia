@@ -1,0 +1,16 @@
+# Instrucciones del proyecto (ejemplo comentado)
+# Copia este fichero como CLAUDE.md en la raíz del proyecto (Claude Code).
+# En OpenCode, el equivalente es AGENTS.md (se genera con /init).
+
+## Sobre este proyecto
+Gestor de tareas en Python sin dependencias externas. Los tests se ejecutan con `python test_tareas.py`.
+
+## Reglas
+- Responde siempre en español.
+- Antes de modificar código, ejecuta los tests para conocer el estado de partida.
+- Cada función nueva debe llevar docstring en español.
+- No toques `almacen.py` sin pedir confirmación explícita.
+
+## Convenciones
+- Nombres de funciones y variables en español.
+- Sin dependencias externas nuevas salvo aprobación.
