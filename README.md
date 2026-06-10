@@ -31,3 +31,4 @@ Sigue la checklist de [`PREPARACION.md`](PREPARACION.md). Son ~15 minutos y nos 
 
 ## Una nota honesta
 Los **conceptos** de esta charla son estables. Los **comandos, versiones y pantallas** de las herramientas cambian cada pocas semanas: si algo de este repo no coincide con lo que ves, **gana la documentación oficial** (enlaces en `recursos/enlaces.md`).
+# charla-agentes-ia
