@@ -1,6 +1,6 @@
 # Preparación previa (haz esto ANTES de la charla — ~15 min)
 
-## 1. En el ordenador
+## 1. Trae un portátil
 Con permisos para instalar software y conexión a internet (habrá wifi, pero si puedes compartir datos móviles como plan B, mejor).
 
 ## 2. Instala UNA herramienta de agente (elige una)
@@ -24,7 +24,7 @@ No es imprescindible: estos ejercicios también se pueden seguir en modo lectura
 
 ## 5. Descarga este repositorio
 **¿Nunca has usado GitHub?** No pasa nada: sigue la mini-guía `recursos/github-basico.md` (resumen: botón verde **Code → Download ZIP**, descomprimir, listo; no hace falta cuenta).
-Si ya usas Git: `git clone https://github.com/jumarfra/charla-agentes-ia.git`.
+Si ya usas Git: `git clone https://github.com/jumarfradev/charla-agentes-ia.git`.
 
 ## ¿Problemas?
 Apunta el error y tráelo: los primeros 10 minutos de la parte práctica son para rescatar instalaciones.

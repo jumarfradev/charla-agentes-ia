@@ -1,6 +1,6 @@
 # Charla "Agentes de IA" — Repositorio de la formación (15/06/2026)
 
-> Repo: https://github.com/jumarfra/charla-agentes-ia
+> Repo: https://github.com/jumarfradev/charla-agentes-ia
 
 Bienvenido/a. Este repositorio contiene **todo lo que necesitas** para la parte práctica de la charla y los recursos para seguir aprendiendo después.
 
