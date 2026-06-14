@@ -1,4 +1,4 @@
-# EJ-4 — Un subagente revisor de solo lectura (para casa, o si sobra tiempo)
+# EJ-4 — El caso del contador mentiroso (subagente revisor de solo lectura)
 
 **Encargo:** crea un subagente "revisor" que NO pueda modificar ficheros y úsalo para resolver el **issue #2** de `app-ejemplo/ISSUES.md` (el contador de pendientes da mal).
 

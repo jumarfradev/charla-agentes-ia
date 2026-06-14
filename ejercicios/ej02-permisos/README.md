@@ -14,3 +14,10 @@
 **Errores típicos:** aprobar todo sin leer; abrir el agente en la carpeta equivocada.
 
 **Hecho cuando:** el comando funciona, los tests pasan y has rechazado un permiso a propósito.
+
+## ¿El comando "hora" te sabe a poco? Elige tu mejora
+La lección es la misma (permisos, plan, tests); el encargo puede ser más divertido. Pide UNA de estas en lugar del issue #1 (siempre "con su test"):
+- **Comando `motivacion`**: suelta una frase motivacional aleatoria de una lista.
+- **Celebración**: que `listar` muestre "🎉 ¡Todo hecho!" cuando no queden pendientes.
+- **Modo pirata**: `python tareas.py listar pirata` escribe las tareas en habla pirata ("¡Arr! Comprar pan, grumete").
+Lo importante no es QUÉ añade, sino que tú apruebas o rechazas CÓMO lo hace.

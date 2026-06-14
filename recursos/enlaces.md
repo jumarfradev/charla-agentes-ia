@@ -35,3 +35,7 @@
 ## Cursos gratuitos para seguir
 - HF AI Agents Course: https://huggingface.co/learn/agents-course
 - HF The Context Course: https://huggingface.co/learn/context-course
+
+## Cuando quieras ir en serio (siguiente nivel, post-charla)
+- GenAI Agents (Nir Diamant): 50+ tutoriales graduados, de bots básicos a multiagente — el paso natural tras esta charla: https://github.com/NirDiamant/GenAI_Agents
+- Agents Towards Production (Nir Diamant): 28 tutoriales de agentes EN PRODUCCIÓN — memoria, MCP, seguridad, evaluación, despliegue. Nota honesta: muchos tutoriales los aporta el fabricante de la herramienta que enseñan; quédate con el patrón, contrasta la herramienta: https://github.com/NirDiamant/agents-towards-production

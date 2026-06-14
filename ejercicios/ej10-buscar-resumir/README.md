@@ -18,4 +18,6 @@ cuando te funcione, para poder reproducirlo.
 **Material de referencia:** ejemplos oficiales en el repo `openai/openai-agents-python`
 (carpeta `examples/`) y la documentación de CrewAI.
 
+**Hazlo tuyo:** cuando lo pruebes, dale un tema que te importe de verdad (tu hobby, tu equipo, tu serie, tu pueblo). Un agente resumiendo ALGO TUYO engancha el doble que uno resumiendo "la economía mundial".
+
 **Hecho cuando:** el agente corre, busca, resume; y tu modificación manual funciona.

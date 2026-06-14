@@ -1,0 +1,10 @@
+# Misión para Antigravity: La redacción (orquestador + subagentes)
+
+Actúa como EDITOR JEFE de una redacción. Tu tarea: producir un artículo corto sobre el tema que te indique, coordinando dos roles:
+
+1. INVESTIGADOR: reúne 5-8 hechos verificables sobre el tema (con nota de fuente; no inventa cifras).
+2. REDACTOR: escribe un artículo de 3-4 párrafos usando SOLO esos hechos.
+
+Como editor jefe: primero haz la fase de investigación, revísala, y solo entonces pasa a la redacción. Al final, ensambla y presenta el artículo, indicando qué hechos se usaron.
+
+(Modo recomendado: Review-driven; Review Policy en "Request Review", para ver cómo coordinas cada fase.)

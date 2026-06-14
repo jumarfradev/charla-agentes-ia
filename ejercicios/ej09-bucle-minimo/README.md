@@ -1,4 +1,4 @@
-# EJ-9 — El bucle mínimo desde cero
+# EJ-9 — El bucle mínimo desde cero  · (OPCIONAL / para quien disfrute programando)
 
 **Objetivo:** desmitificar. Un agente básico son ~100 líneas; los frameworks añaden comodidad, no magia.
 
@@ -19,3 +19,5 @@ python bucle_minimo.py "¿Qué hora es y qué ficheros hay aquí?"
 **Referencia más completa:** la carpeta `agents/` de `anthropics/claude-quickstarts` (mini-framework educativo oficial).
 
 **¿Sin clave de API?** Usa la variante local: `variante_ollama.py` (requiere Ollama instalado y un modelo descargado en casa — ver `recursos/sin-coste.md`).
+
+**Juego de predicción (en clase):** antes de ejecutarlo, cada uno apunta cuántas vueltas del bucle y cuántas llamadas a herramienta necesitará el agente. Quien más se acerque, gana. (Y de paso interioriza que el agente DECIDE: nadie lo sabe seguro de antemano.)
